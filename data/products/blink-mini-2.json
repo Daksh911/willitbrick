@@ -1,0 +1,120 @@
+{
+  "$schema": "../product.schema.json",
+  "id": "blink-mini-2",
+  "name": "Blink Mini 2",
+  "brand": "Blink",
+  "category": "camera",
+  "match": {
+    "brands": [
+      "blink"
+    ],
+    "exact": [
+      [
+        "mini 2"
+      ]
+    ],
+    "possible": [],
+    "exclude": [
+      "mini 2k",
+      "mini 2k+"
+    ],
+    "doubt": [
+      "outdoor 4",
+      "doorbell",
+      "floodlight"
+    ]
+  },
+  "answers": {
+    "worksOffline": {
+      "value": "no",
+      "summary": "Blink says its devices need an always-on internet connection.",
+      "basis": "stated",
+      "sources": [
+        {
+          "url": "https://support.blinkforhome.com/en_US/faq-sync-module-2",
+          "title": "Sync Module 2 FAQ",
+          "publisher": "Blink",
+          "mustContain": [
+            "Blink devices need an always-on 2.4 GHz Wi-Fi internet connection"
+          ]
+        }
+      ],
+      "lastVerified": "2026-12-27"
+    },
+    "accountRequired": {
+      "value": "yes",
+      "summary": "Setup needs the Blink app and a Blink account.",
+      "basis": "stated",
+      "sources": [
+        {
+          "url": "https://support.blinkforhome.com/en_US/setting-up-mini-2",
+          "title": "Blink Mini 2 Setup Guide",
+          "publisher": "Blink",
+          "mustContain": [
+            "must first have the Blink app installed and a Blink Account"
+          ]
+        }
+      ],
+      "lastVerified": "2026-12-27"
+    },
+    "subscription": {
+      "value": "optional",
+      "summary": "Cloud clips need a Blink plan. Without one, clips can be saved to your own drive using a separate Sync Module.",
+      "basis": "stated",
+      "sources": [
+        {
+          "url": "https://support.blinkforhome.com/en_US/faq-sync-module-2",
+          "title": "Sync Module 2 FAQ",
+          "publisher": "Blink",
+          "mustContain": [
+            "Blink devices need an always-on 2.4 GHz Wi-Fi internet connection"
+          ]
+        },
+        {
+          "url": "https://support.blinkforhome.com/en_US/681665",
+          "title": "Local Storage with Sync Module",
+          "publisher": "Blink",
+          "mustContain": [
+            "Local Storage is an optional feature",
+            "Mini 2"
+          ]
+        }
+      ],
+      "lastVerified": "2026-12-27"
+    },
+    "supportEnd": {
+      "value": "date",
+      "date": "2030-12-31",
+      "atLeast": true,
+      "summary": "Security updates are promised until at least this date.",
+      "basis": "stated",
+      "sources": [
+        {
+          "url": "https://support.blinkforhome.com/en_US/blink-device-software-security-updates",
+          "title": "Blink Device Software Security Updates",
+          "publisher": "Blink",
+          "mustContain": [
+            "Mini 2 Camera (2024 Release) December 31, 2030"
+          ]
+        }
+      ],
+      "lastVerified": "2026-12-27"
+    },
+    "afterShutdown": {
+      "value": "none",
+      "summary": "Blink says its devices need a constant internet connection, so nothing is likely to work without Blink's servers.",
+      "basis": "inferred",
+      "sources": [
+        {
+          "url": "https://support.blinkforhome.com/en_US/faq-sync-module-2",
+          "title": "Sync Module 2 FAQ",
+          "publisher": "Blink",
+          "mustContain": [
+            "Blink devices need an always-on 2.4 GHz Wi-Fi internet connection"
+          ]
+        }
+      ],
+      "lastVerified": "2026-12-27"
+    }
+  }
+}

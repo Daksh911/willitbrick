@@ -1,0 +1,23 @@
+{
+  "manifest_version": 3,
+  "name": "WillItBrick",
+  "version": "0.0.0",
+  "description": "See if a smart device could become useless when its maker shuts down the servers.",
+  "minimum_chrome_version": "120",
+  "icons": { "16": "icons/16.png", "48": "icons/48.png", "128": "icons/128.png" },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://www.amazon.in/dp/*",
+        "https://www.amazon.in/*/dp/*",
+        "https://www.amazon.in/gp/product/*",
+        "https://www.amazon.com/dp/*",
+        "https://www.amazon.com/*/dp/*",
+        "https://www.amazon.com/gp/product/*",
+        "https://www.flipkart.com/*/p/*"
+      ],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}

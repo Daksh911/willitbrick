@@ -1,0 +1,115 @@
+{
+  "$schema": "../product.schema.json",
+  "id": "xiaomi-smart-camera-c200",
+  "name": "Xiaomi Smart Camera C200",
+  "brand": "Xiaomi",
+  "category": "camera",
+  "match": {
+    "brands": [
+      "xiaomi",
+      "mi"
+    ],
+    "exact": [
+      [
+        "c200"
+      ],
+      [
+        "mjsxj14cm"
+      ]
+    ],
+    "possible": [],
+    "exclude": [
+      "tapo",
+      "tp link"
+    ],
+    "doubt": []
+  },
+  "answers": {
+    "worksOffline": {
+      "value": "partly",
+      "summary": "It keeps recording to a microSD card without internet, once it has been connected at least once. Xiaomi does not say whether live view works.",
+      "basis": "stated",
+      "sources": [
+        {
+          "url": "https://www.mi.com/global/support/faq/details/KA-86464/",
+          "title": "Xiaomi Smart Camera C200 FAQ",
+          "publisher": "Xiaomi",
+          "mustContain": [
+            "it will continue to record video on the SD card even when the network is disconnected"
+          ]
+        }
+      ],
+      "lastVerified": "2026-12-27"
+    },
+    "accountRequired": {
+      "value": "yes",
+      "summary": "The camera has to be added in the Xiaomi Home app.",
+      "basis": "stated",
+      "sources": [
+        {
+          "url": "https://www.mi.com/global/support/faq/details/KA-86464/",
+          "title": "Xiaomi Smart Camera C200 FAQ",
+          "publisher": "Xiaomi",
+          "mustContain": [
+            "How to connect the Xiaomi Smart Camera C200 to the Xiaomi Home App"
+          ]
+        }
+      ],
+      "lastVerified": "2026-12-27"
+    },
+    "subscription": {
+      "value": "optional",
+      "summary": "microSD recording works without a plan. Cloud storage is sold as a package.",
+      "basis": "stated",
+      "sources": [
+        {
+          "url": "https://www.mi.com/global/support/faq/details/KA-86464/",
+          "title": "Xiaomi Smart Camera C200 FAQ",
+          "publisher": "Xiaomi",
+          "mustContain": [
+            "you can purchase a package according to your needs"
+          ]
+        },
+        {
+          "url": "https://www.mi.com/global/support/faq/details/KA-86464/",
+          "title": "Xiaomi Smart Camera C200 FAQ",
+          "publisher": "Xiaomi",
+          "mustContain": [
+            "it will continue to record video on the SD card even when the network is disconnected"
+          ]
+        }
+      ],
+      "lastVerified": "2026-12-27"
+    },
+    "supportEnd": {
+      "value": "unknown",
+      "summary": "No date found. Xiaomi's security update list loaded without any product entries when we checked.",
+      "basis": "none",
+      "sources": [
+        {
+          "url": "https://trust.mi.com/misrc/updates/iot?tab=update",
+          "title": "Security updates for IoT devices",
+          "publisher": "Xiaomi",
+          "mustContain": []
+        }
+      ],
+      "lastVerified": "2026-12-27"
+    },
+    "afterShutdown": {
+      "value": "some",
+      "summary": "microSD recording should continue on a camera that is already set up. The app may stop working.",
+      "basis": "inferred",
+      "sources": [
+        {
+          "url": "https://www.mi.com/global/support/faq/details/KA-86464/",
+          "title": "Xiaomi Smart Camera C200 FAQ",
+          "publisher": "Xiaomi",
+          "mustContain": [
+            "it will continue to record video on the SD card even when the network is disconnected"
+          ]
+        }
+      ],
+      "lastVerified": "2026-12-27"
+    }
+  }
+}

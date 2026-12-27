@@ -1,0 +1,72 @@
+name: Add a product
+description: Suggest a smart device for the database
+title: "Add: "
+body:
+  - type: markdown
+    attributes:
+      value: Please open and read a source for every answer. If you can't find one, write "unknown". Don't guess.
+  - type: input
+    id: model
+    attributes:
+      label: Brand and exact model number
+      placeholder: TP-Link Tapo C200
+    validations:
+      required: true
+  - type: textarea
+    id: listings
+    attributes:
+      label: Product pages
+      description: Links on Amazon.in, Amazon.com or Flipkart
+    validations:
+      required: true
+  - type: textarea
+    id: offline
+    attributes:
+      label: Does it work without internet?
+      description: Your answer and a link to the source, or "unknown"
+    validations:
+      required: true
+  - type: textarea
+    id: account
+    attributes:
+      label: Is an app or account required?
+      description: Your answer and a link to the source, or "unknown"
+    validations:
+      required: true
+  - type: textarea
+    id: subscription
+    attributes:
+      label: Is a subscription needed, and for which features?
+      description: Your answer and a link to the source, or "unknown"
+    validations:
+      required: true
+  - type: textarea
+    id: support
+    attributes:
+      label: When does official support end?
+      description: Your answer and a link to the source, or "unknown"
+    validations:
+      required: true
+  - type: textarea
+    id: shutdown
+    attributes:
+      label: What still works if the company shuts down?
+      description: Your answer and a link to the source, or "unknown"
+    validations:
+      required: true
+  - type: input
+    id: checked
+    attributes:
+      label: Date you checked the sources
+      placeholder: YYYY-MM-DD
+    validations:
+      required: true
+  - type: checkboxes
+    id: rules
+    attributes:
+      label: Before you submit
+      options:
+        - label: I opened every source and it supports my answer
+          required: true
+        - label: The model number matches exactly
+          required: true

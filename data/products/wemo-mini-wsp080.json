@@ -1,0 +1,123 @@
+{
+  "$schema": "../product.schema.json",
+  "id": "wemo-mini-wsp080",
+  "name": "Belkin Wemo Mini Smart Plug (WSP080)",
+  "brand": "Belkin Wemo",
+  "category": "plug",
+  "match": {
+    "brands": [
+      "wemo",
+      "belkin"
+    ],
+    "exact": [
+      [
+        "wsp080"
+      ]
+    ],
+    "possible": [
+      [
+        "mini",
+        "plug"
+      ],
+      [
+        "wifi smart plug"
+      ],
+      [
+        "wi fi smart plug"
+      ]
+    ],
+    "exclude": [
+      "wsp100",
+      "wsp090",
+      "f7c063",
+      "f7c027",
+      "thread",
+      "outdoor"
+    ],
+    "doubt": []
+  },
+  "answers": {
+    "worksOffline": {
+      "value": "partly",
+      "summary": "Only plugs added to Apple HomeKit before 31 Jan 2026 keep working, on the local network.",
+      "basis": "stated",
+      "sources": [
+        {
+          "url": "https://www.belkin.com/support/wemo",
+          "title": "Wemo Support Ending",
+          "publisher": "Belkin",
+          "mustContain": [
+            "Devices not configured with HomeKit will lose smart functionality",
+            "WSP080"
+          ]
+        }
+      ],
+      "lastVerified": "2026-12-27"
+    },
+    "accountRequired": {
+      "value": "yes",
+      "summary": "It relied on the Wemo app or Apple HomeKit. Neither can set up a new plug any more.",
+      "basis": "stated",
+      "sources": [
+        {
+          "url": "https://www.belkin.com/support/wemo",
+          "title": "Wemo Support Ending",
+          "publisher": "Belkin",
+          "mustContain": [
+            "New setup or reconfiguration via the Wemo app or HomeKit will not be possible after this date"
+          ]
+        }
+      ],
+      "lastVerified": "2026-12-27"
+    },
+    "subscription": {
+      "value": "unknown",
+      "summary": "The shutdown notice does not mention paid plans.",
+      "basis": "none",
+      "sources": [
+        {
+          "url": "https://www.belkin.com/support/wemo",
+          "title": "Wemo Support Ending",
+          "publisher": "Belkin",
+          "mustContain": []
+        }
+      ],
+      "lastVerified": "2026-12-27"
+    },
+    "supportEnd": {
+      "value": "date",
+      "date": "2026-01-31",
+      "atLeast": false,
+      "summary": "Belkin ended the Wemo cloud service and app support on this date.",
+      "basis": "stated",
+      "sources": [
+        {
+          "url": "https://www.belkin.com/support/wemo",
+          "title": "Wemo Support Ending",
+          "publisher": "Belkin",
+          "mustContain": [
+            "The Wemo cloud service will be shut down on January 31, 2026"
+          ]
+        }
+      ],
+      "lastVerified": "2026-12-27"
+    },
+    "afterShutdown": {
+      "value": "none",
+      "summary": "This has already happened. A plug bought now cannot be set up. Only plugs added to HomeKit before the shutdown still work.",
+      "basis": "stated",
+      "sources": [
+        {
+          "url": "https://www.belkin.com/support/wemo",
+          "title": "Wemo Support Ending",
+          "publisher": "Belkin",
+          "mustContain": [
+            "New setup or reconfiguration",
+            "Devices not configured with HomeKit will lose smart functionality"
+          ]
+        }
+      ],
+      "lastVerified": "2026-12-27"
+    }
+  }
+}

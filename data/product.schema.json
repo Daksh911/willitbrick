@@ -1,0 +1,86 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "WillItBrick product",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["$schema", "id", "name", "brand", "category", "match", "answers"],
+  "properties": {
+    "$schema": { "type": "string" },
+    "id": { "type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$" },
+    "name": { "type": "string", "minLength": 3 },
+    "brand": { "type": "string", "minLength": 2 },
+    "category": { "enum": ["camera", "plug"] },
+    "match": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["brands", "exact", "possible", "exclude", "doubt"],
+      "properties": {
+        "brands": { "$ref": "#/definitions/phrases", "minItems": 1 },
+        "exact": { "type": "array", "minItems": 1, "items": { "allOf": [{ "$ref": "#/definitions/phrases" }, { "minItems": 1 }] } },
+        "possible": { "type": "array", "items": { "allOf": [{ "$ref": "#/definitions/phrases" }, { "minItems": 1 }] } },
+        "exclude": { "$ref": "#/definitions/phrases" },
+        "doubt": { "$ref": "#/definitions/phrases" }
+      }
+    },
+    "answers": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["worksOffline", "accountRequired", "subscription", "supportEnd", "afterShutdown"],
+      "properties": {
+        "worksOffline": { "allOf": [{ "$ref": "#/definitions/answer" }, { "properties": { "value": { "enum": ["yes", "partly", "no", "unknown"] } } }] },
+        "accountRequired": { "allOf": [{ "$ref": "#/definitions/answer" }, { "properties": { "value": { "enum": ["yes", "no", "unknown"] } } }] },
+        "subscription": { "allOf": [{ "$ref": "#/definitions/answer" }, { "properties": { "value": { "enum": ["no", "optional", "required", "unknown"] } } }] },
+        "supportEnd": {
+          "allOf": [
+            { "$ref": "#/definitions/answer" },
+            { "properties": { "value": { "enum": ["date", "unknown"] } } },
+            {
+              "if": { "properties": { "value": { "const": "date" } } },
+              "then": { "required": ["date", "atLeast"] },
+              "else": { "not": { "required": ["date"] } }
+            }
+          ]
+        },
+        "afterShutdown": { "allOf": [{ "$ref": "#/definitions/answer" }, { "properties": { "value": { "enum": ["most", "some", "none", "unknown"] } } }] }
+      }
+    }
+  },
+  "definitions": {
+    "phrases": { "type": "array", "items": { "type": "string", "pattern": "^[a-z0-9+]+( [a-z0-9+]+)*$" } },
+    "isoDate": { "type": "string", "pattern": "^20[0-9]{2}-(0[1-9]|1[0-2])-(0[1-9]|[12][0-9]|3[01])$" },
+    "source": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["url", "title", "publisher", "mustContain"],
+      "properties": {
+        "url": { "type": "string", "pattern": "^https://" },
+        "title": { "type": "string", "minLength": 3 },
+        "publisher": { "type": "string", "minLength": 2 },
+        "scope": { "type": "string", "description": "Country the source applies to, when it is regional." },
+        "mustContain": { "type": "array", "items": { "type": "string", "minLength": 3 }, "description": "Short phrases that prove the page still supports the answer." }
+      }
+    },
+    "answer": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["value", "summary", "basis", "sources", "lastVerified"],
+      "properties": {
+        "value": { "type": "string" },
+        "date": { "$ref": "#/definitions/isoDate" },
+        "atLeast": { "type": "boolean" },
+        "summary": { "type": "string", "minLength": 10, "maxLength": 260 },
+        "basis": { "enum": ["stated", "inferred", "none"] },
+        "sources": { "type": "array", "minItems": 1, "items": { "$ref": "#/definitions/source" } },
+        "lastVerified": { "$ref": "#/definitions/isoDate" }
+      },
+      "if": { "properties": { "value": { "const": "unknown" } } },
+      "then": { "properties": { "basis": { "const": "none" } } },
+      "else": {
+        "properties": {
+          "basis": { "enum": ["stated", "inferred"] },
+          "sources": { "items": { "properties": { "mustContain": { "minItems": 1 } } } }
+        }
+      }
+    }
+  }
+}

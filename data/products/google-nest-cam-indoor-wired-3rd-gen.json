@@ -1,0 +1,150 @@
+{
+  "$schema": "../product.schema.json",
+  "id": "google-nest-cam-indoor-wired-3rd-gen",
+  "name": "Google Nest Cam Indoor (wired, 3rd gen)",
+  "brand": "Google Nest",
+  "category": "camera",
+  "match": {
+    "brands": [
+      "google",
+      "nest"
+    ],
+    "exact": [
+      [
+        "nest cam",
+        "indoor",
+        "3rd gen"
+      ],
+      [
+        "nest cam",
+        "indoor",
+        "3rd generation"
+      ]
+    ],
+    "possible": [
+      [
+        "nest cam",
+        "indoor",
+        "wired"
+      ]
+    ],
+    "exclude": [
+      "outdoor",
+      "floodlight",
+      "battery",
+      "1st gen",
+      "2nd gen",
+      "1st generation",
+      "2nd generation",
+      "nest cam iq"
+    ],
+    "doubt": [
+      "doorbell"
+    ]
+  },
+  "answers": {
+    "worksOffline": {
+      "value": "partly",
+      "summary": "No live video while offline. It saves up to one hour of events inside the camera and uploads them when it reconnects.",
+      "basis": "stated",
+      "sources": [
+        {
+          "url": "https://support.google.com/googlenest/answer/9242083?hl=en",
+          "title": "Learn how Nest cameras store recorded video",
+          "publisher": "Google",
+          "mustContain": [
+            "Nest Cam Indoor (wired, 3rd gen)",
+            "up to one hour of events",
+            "internal memory is not accessible"
+          ]
+        },
+        {
+          "url": "https://support.google.com/googlenest/answer/9239727?hl=en",
+          "title": "Fix issues with your Nest camera or doorbell Wi-Fi",
+          "publisher": "Google",
+          "mustContain": [
+            "can't stream live video or save video to the cloud"
+          ]
+        }
+      ],
+      "lastVerified": "2026-12-27"
+    },
+    "accountRequired": {
+      "value": "yes",
+      "summary": "Needs the Google Home app and a Google Account.",
+      "basis": "stated",
+      "sources": [
+        {
+          "url": "https://store.google.com/us/product/nest_cam_indoor_wired_3rd_gen_specs?hl=en-US",
+          "title": "Nest Cam Indoor tech specs",
+          "publisher": "Google",
+          "mustContain": [
+            "Requires the Google Home app and a Google Account"
+          ]
+        }
+      ],
+      "lastVerified": "2026-12-27"
+    },
+    "subscription": {
+      "value": "optional",
+      "summary": "Free: up to 6 hours of short event previews. Longer history (30 to 60 days) and 24/7 recording need Google Home Premium.",
+      "basis": "stated",
+      "sources": [
+        {
+          "url": "https://store.google.com/us/product/nest_cam_indoor_wired_3rd_gen_specs?hl=en-US",
+          "title": "Nest Cam Indoor tech specs",
+          "publisher": "Google",
+          "mustContain": [
+            "up to 6 hours of event video previews",
+            "requires the Advanced plan"
+          ]
+        }
+      ],
+      "lastVerified": "2026-12-27"
+    },
+    "supportEnd": {
+      "value": "date",
+      "date": "2030-10-01",
+      "atLeast": true,
+      "summary": "Google commits to security updates until at least this date.",
+      "basis": "stated",
+      "sources": [
+        {
+          "url": "https://support.google.com/product-documentation/answer/10231940?hl=en",
+          "title": "Security updates for Google Nest devices",
+          "publisher": "Google",
+          "mustContain": [
+            "Nest Cam Indoor (wired, 3rd gen) 10/1/2025 10/1/2030"
+          ]
+        }
+      ],
+      "lastVerified": "2026-12-27"
+    },
+    "afterShutdown": {
+      "value": "none",
+      "summary": "Live video needs a connection, and owners cannot open the camera's internal memory, so nothing useful is likely to work without Google's servers.",
+      "basis": "inferred",
+      "sources": [
+        {
+          "url": "https://support.google.com/googlenest/answer/9239727?hl=en",
+          "title": "Fix issues with your Nest camera or doorbell Wi-Fi",
+          "publisher": "Google",
+          "mustContain": [
+            "can't stream live video or save video to the cloud"
+          ]
+        },
+        {
+          "url": "https://support.google.com/googlenest/answer/9242083?hl=en",
+          "title": "Learn how Nest cameras store recorded video",
+          "publisher": "Google",
+          "mustContain": [
+            "Nest Cam Indoor (wired, 3rd gen)",
+            "up to one hour of events",
+            "internal memory is not accessible"
+          ]
+        }
+      ],
+      "lastVerified": "2026-12-27"
+    }
+  }
+}

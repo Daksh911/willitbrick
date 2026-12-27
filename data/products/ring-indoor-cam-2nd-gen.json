@@ -1,0 +1,131 @@
+{
+  "$schema": "../product.schema.json",
+  "id": "ring-indoor-cam-2nd-gen",
+  "name": "Ring Indoor Cam (2nd Gen)",
+  "brand": "Ring",
+  "category": "camera",
+  "match": {
+    "brands": [
+      "ring"
+    ],
+    "exact": [
+      [
+        "indoor cam 2nd gen"
+      ],
+      [
+        "indoor camera 2nd gen"
+      ],
+      [
+        "indoor cam 2nd generation"
+      ],
+      [
+        "indoor camera 2nd generation"
+      ]
+    ],
+    "possible": [
+      [
+        "indoor cam"
+      ],
+      [
+        "indoor camera"
+      ]
+    ],
+    "exclude": [
+      "pan tilt",
+      "indoor cam plus",
+      "2k",
+      "4k",
+      "1st gen",
+      "outdoor",
+      "stick up"
+    ],
+    "doubt": [
+      "doorbell"
+    ]
+  },
+  "answers": {
+    "worksOffline": {
+      "value": "no",
+      "summary": "When the camera is offline there is no live video, no alerts and no recording.",
+      "basis": "stated",
+      "sources": [
+        {
+          "url": "https://ring.com/support/articles/uii72/Fixing-offline-devices",
+          "title": "Fixing offline devices",
+          "publisher": "Ring",
+          "mustContain": [
+            "you will not be able to view live video, get alerts, or record events"
+          ]
+        }
+      ],
+      "lastVerified": "2026-12-27"
+    },
+    "accountRequired": {
+      "value": "yes",
+      "summary": "Setup needs the Ring app and a Ring account.",
+      "basis": "stated",
+      "sources": [
+        {
+          "url": "https://ring.com/us/en/support/articles/8wx60/Setting-Up-Your-Indoor-Cam-in-the-Ring-App",
+          "title": "Setting up your Indoor Cam in the Ring app",
+          "publisher": "Ring",
+          "mustContain": [
+            "Create a Ring account"
+          ]
+        }
+      ],
+      "lastVerified": "2026-12-27"
+    },
+    "subscription": {
+      "value": "optional",
+      "summary": "Live view, motion alerts and two-way talk are free. Recording and watching past video needs a paid Ring plan.",
+      "basis": "stated",
+      "sources": [
+        {
+          "url": "https://ring.com/support/articles/sjo2f/Using-Live-View",
+          "title": "Using Live View",
+          "publisher": "Ring",
+          "mustContain": [
+            "without a subscription",
+            "requires a Ring subscription"
+          ]
+        }
+      ],
+      "lastVerified": "2026-12-27"
+    },
+    "supportEnd": {
+      "value": "date",
+      "date": "2030-12-31",
+      "atLeast": true,
+      "summary": "Security updates are promised until at least this date.",
+      "basis": "stated",
+      "sources": [
+        {
+          "url": "https://ring.com/support/articles/ri2p1/Information-on-Ring-Devices-Software-Security-Updates",
+          "title": "Ring Devices Software Security Updates",
+          "publisher": "Ring",
+          "mustContain": [
+            "Indoor Cam (2nd Gen) - Black, White 31 December 2030"
+          ]
+        }
+      ],
+      "lastVerified": "2026-12-27"
+    },
+    "afterShutdown": {
+      "value": "none",
+      "summary": "Ring says nothing works while the camera is offline, so nothing is likely to work without Ring's servers.",
+      "basis": "inferred",
+      "sources": [
+        {
+          "url": "https://ring.com/support/articles/uii72/Fixing-offline-devices",
+          "title": "Fixing offline devices",
+          "publisher": "Ring",
+          "mustContain": [
+            "you will not be able to view live video, get alerts, or record events"
+          ]
+        }
+      ],
+      "lastVerified": "2026-12-27"
+    }
+  }
+}

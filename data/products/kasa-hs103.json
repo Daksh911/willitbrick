@@ -1,0 +1,121 @@
+{
+  "$schema": "../product.schema.json",
+  "id": "kasa-hs103",
+  "name": "TP-Link Kasa HS103",
+  "brand": "TP-Link Kasa",
+  "category": "plug",
+  "match": {
+    "brands": [
+      "kasa",
+      "tp link"
+    ],
+    "exact": [
+      [
+        "hs103"
+      ]
+    ],
+    "possible": [
+      [
+        "hs103p2"
+      ],
+      [
+        "hs103p3"
+      ],
+      [
+        "hs103p4"
+      ]
+    ],
+    "exclude": [],
+    "doubt": []
+  },
+  "answers": {
+    "worksOffline": {
+      "value": "partly",
+      "summary": "Timers and schedules keep running without internet. After a power cut the plug needs internet to reset its clock. We found no official statement on app control.",
+      "basis": "stated",
+      "sources": [
+        {
+          "url": "https://www.tp-link.com/us/support/faq/2463/",
+          "title": "Common questions about Schedule, Timer and Away mode",
+          "publisher": "TP-Link",
+          "mustContain": [
+            "Will schedule, timer, and away mode still work when the Smart device does not have internet access"
+          ]
+        },
+        {
+          "url": "https://www.tp-link.com/us/support/faq/1390",
+          "title": "General questions about Kasa Smart",
+          "publisher": "TP-Link",
+          "mustContain": [
+            "continue to function even when the Internet is down"
+          ]
+        }
+      ],
+      "lastVerified": "2026-12-27"
+    },
+    "accountRequired": {
+      "value": "yes",
+      "summary": "A TP-Link account is required to use the Kasa app.",
+      "basis": "stated",
+      "sources": [
+        {
+          "url": "https://www.tp-link.com/us/support/faq/946/",
+          "title": "How to set up a Kasa device",
+          "publisher": "TP-Link",
+          "mustContain": [
+            "A TP-Link account is required to use the Kasa app"
+          ]
+        }
+      ],
+      "lastVerified": "2026-12-27"
+    },
+    "subscription": {
+      "value": "no",
+      "summary": "The official page describes control through the free Kasa app and mentions no paid plan.",
+      "basis": "stated",
+      "sources": [
+        {
+          "url": "https://www.tp-link.com/us/home-networking/smart-plug/hs103/",
+          "title": "HS103 product page",
+          "publisher": "TP-Link",
+          "mustContain": [
+            "using the free Kasa app"
+          ],
+          "scope": "US"
+        }
+      ],
+      "lastVerified": "2026-12-27"
+    },
+    "supportEnd": {
+      "value": "unknown",
+      "summary": "TP-Link's UK list does not include the HS103, and we found no date elsewhere.",
+      "basis": "none",
+      "sources": [
+        {
+          "url": "https://static.tp-link.com/upload/manual/2026/202609/20260907/Statements%20of%20PSTI%20Compliance_TP-Link.pdf",
+          "title": "UK product security compliance statement",
+          "publisher": "TP-Link",
+          "mustContain": [],
+          "scope": "UK"
+        }
+      ],
+      "lastVerified": "2026-12-27"
+    },
+    "afterShutdown": {
+      "value": "some",
+      "summary": "Schedules already saved on the plug should keep running until a power cut. App control may stop, because the app needs an account.",
+      "basis": "inferred",
+      "sources": [
+        {
+          "url": "https://www.tp-link.com/us/support/faq/2463/",
+          "title": "Common questions about Schedule, Timer and Away mode",
+          "publisher": "TP-Link",
+          "mustContain": [
+            "Will schedule, timer, and away mode still work when the Smart device does not have internet access"
+          ]
+        }
+      ],
+      "lastVerified": "2026-12-27"
+    }
+  }
+}

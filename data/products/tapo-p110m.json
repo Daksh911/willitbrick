@@ -1,0 +1,134 @@
+{
+  "$schema": "../product.schema.json",
+  "id": "tapo-p110m",
+  "name": "TP-Link Tapo P110M",
+  "brand": "TP-Link Tapo",
+  "category": "plug",
+  "match": {
+    "brands": [
+      "tapo",
+      "tp link"
+    ],
+    "exact": [
+      [
+        "p110m"
+      ]
+    ],
+    "possible": [],
+    "exclude": [],
+    "doubt": []
+  },
+  "answers": {
+    "worksOffline": {
+      "value": "yes",
+      "summary": "On/off control works in the Tapo app on your home network when the internet is down, and schedules keep running.",
+      "basis": "stated",
+      "sources": [
+        {
+          "url": "https://www.tp-link.com/us/home-networking/smart-plug/tapo-p110m/",
+          "title": "Tapo P110M product page",
+          "publisher": "TP-Link",
+          "scope": "US",
+          "mustContain": [
+            "remain accessible via the Tapo app, even when the household goes offline"
+          ]
+        },
+        {
+          "url": "https://www.tp-link.com/au/technology/matter/",
+          "title": "TP-Link Matter",
+          "publisher": "TP-Link",
+          "mustContain": [
+            "accessible through the Tapo/Kasa app even when your home goes offline"
+          ]
+        },
+        {
+          "url": "https://www.tp-link.com/us/support/faq/2463/",
+          "title": "Common questions about Schedule, Timer and Away mode",
+          "publisher": "TP-Link",
+          "mustContain": [
+            "Will schedule, timer, and away mode still work when the Smart device does not have internet access"
+          ]
+        }
+      ],
+      "lastVerified": "2026-12-27"
+    },
+    "accountRequired": {
+      "value": "yes",
+      "summary": "An app is needed for setup: the Tapo app, or any Matter app such as Apple Home, Google Home or Alexa.",
+      "basis": "stated",
+      "sources": [
+        {
+          "url": "https://www.tp-link.com/uk/home-networking/smart-plug/tapo-p110m/",
+          "title": "Tapo P110M product page",
+          "publisher": "TP-Link",
+          "mustContain": [
+            "set up Tapo P110M by scanning the included code with any Matter-compatible app"
+          ],
+          "scope": "UK"
+        }
+      ],
+      "lastVerified": "2026-12-27"
+    },
+    "subscription": {
+      "value": "unknown",
+      "summary": "The official pages we checked do not say either way.",
+      "basis": "none",
+      "sources": [
+        {
+          "url": "https://www.tp-link.com/uk/home-networking/smart-plug/tapo-p110m/",
+          "title": "Tapo P110M product page",
+          "publisher": "TP-Link",
+          "mustContain": [
+            "set up Tapo P110M by scanning the included code with any Matter-compatible app"
+          ],
+          "scope": "UK"
+        }
+      ],
+      "lastVerified": "2026-12-27"
+    },
+    "supportEnd": {
+      "value": "date",
+      "date": "2029-12-31",
+      "atLeast": true,
+      "summary": "The UK list promises security updates until at least this date (V1).",
+      "basis": "stated",
+      "sources": [
+        {
+          "url": "https://static.tp-link.com/upload/manual/2026/202609/20260907/Statements%20of%20PSTI%20Compliance_TP-Link.pdf",
+          "title": "UK product security compliance statement",
+          "publisher": "TP-Link",
+          "mustContain": [
+            "Tapo P110M V1 31/12/2029"
+          ],
+          "scope": "UK"
+        }
+      ],
+      "lastVerified": "2026-12-27"
+    },
+    "afterShutdown": {
+      "value": "most",
+      "summary": "It can be set up and controlled through other companies' Matter apps, so on/off control should survive. Tapo-only extras may stop.",
+      "basis": "inferred",
+      "sources": [
+        {
+          "url": "https://www.tp-link.com/uk/home-networking/smart-plug/tapo-p110m/",
+          "title": "Tapo P110M product page",
+          "publisher": "TP-Link",
+          "mustContain": [
+            "set up Tapo P110M by scanning the included code with any Matter-compatible app"
+          ],
+          "scope": "UK"
+        },
+        {
+          "url": "https://www.tp-link.com/au/technology/matter/",
+          "title": "TP-Link Matter",
+          "publisher": "TP-Link",
+          "mustContain": [
+            "accessible through the Tapo/Kasa app even when your home goes offline"
+          ]
+        }
+      ],
+      "lastVerified": "2026-12-27"
+    }
+  }
+}

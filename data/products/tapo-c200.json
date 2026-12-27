@@ -1,0 +1,131 @@
+{
+  "$schema": "../product.schema.json",
+  "id": "tapo-c200",
+  "name": "TP-Link Tapo C200",
+  "brand": "TP-Link Tapo",
+  "category": "camera",
+  "match": {
+    "brands": [
+      "tapo",
+      "tp link"
+    ],
+    "exact": [
+      [
+        "c200"
+      ]
+    ],
+    "possible": [
+      [
+        "c200p2"
+      ]
+    ],
+    "exclude": [],
+    "doubt": [
+      "p2"
+    ]
+  },
+  "answers": {
+    "worksOffline": {
+      "value": "partly",
+      "summary": "Live view on the same Wi-Fi and microSD recording keep working. Alerts and cloud features stop. First setup needs internet.",
+      "basis": "stated",
+      "sources": [
+        {
+          "url": "https://www.tp-link.com/us/support/faq/2742/",
+          "title": "Tapo Cameras: Setup, Features and Settings",
+          "publisher": "TP-Link",
+          "mustContain": [
+            "without an Internet connection",
+            "Local storage via SD card will continue to work",
+            "Tapo C200",
+            "Tapo C210"
+          ]
+        }
+      ],
+      "lastVerified": "2026-12-27"
+    },
+    "accountRequired": {
+      "value": "yes",
+      "summary": "Setup needs the Tapo app and a TP-Link ID.",
+      "basis": "stated",
+      "sources": [
+        {
+          "url": "https://www.tp-link.com/us/support/faq/2710/",
+          "title": "Tapo Camera Setup: How to Use the Tapo App",
+          "publisher": "TP-Link",
+          "mustContain": [
+            "TP-Link ID"
+          ]
+        }
+      ],
+      "lastVerified": "2026-12-27"
+    },
+    "subscription": {
+      "value": "optional",
+      "summary": "Live view, motion alerts and microSD recording are free. A Tapo Care plan adds cloud clip history, snapshot alerts and video summaries.",
+      "basis": "stated",
+      "sources": [
+        {
+          "url": "https://www.tp-link.com/sg/support/faq/2945/",
+          "title": "General Questions about Tapo Care",
+          "publisher": "TP-Link",
+          "mustContain": [
+            "Without Tapo Care",
+            "Cloud video clip history",
+            "Local storage"
+          ]
+        }
+      ],
+      "lastVerified": "2026-12-27"
+    },
+    "supportEnd": {
+      "value": "date",
+      "date": "2027-07-11",
+      "atLeast": false,
+      "summary": "Depends on the hardware version. The UK list runs from 11 Jul 2027 (V1 to V3) to 16 Jan 2030 (V5). Singapore lists 13 Feb 2028. The earliest date is used here.",
+      "basis": "stated",
+      "sources": [
+        {
+          "url": "https://static.tp-link.com/upload/manual/2026/202609/20260907/Statements%20of%20PSTI%20Compliance_TP-Link.pdf",
+          "title": "UK product security compliance statement",
+          "publisher": "TP-Link",
+          "mustContain": [
+            "Tapo C200 V1, V2, V3 11/7/2027",
+            "Tapo C200 V5 16/1/2030"
+          ],
+          "scope": "UK"
+        },
+        {
+          "url": "https://www.tp-link.com/sg/support/faq/3182/",
+          "title": "Duration of Security Support",
+          "publisher": "TP-Link",
+          "mustContain": [
+            "Tapo C200",
+            "13-Feb-28"
+          ],
+          "scope": "Singapore"
+        }
+      ],
+      "lastVerified": "2026-12-27"
+    },
+    "afterShutdown": {
+      "value": "some",
+      "summary": "A camera that is already set up should keep local live view and microSD recording. New setups and logins may fail.",
+      "basis": "inferred",
+      "sources": [
+        {
+          "url": "https://www.tp-link.com/us/support/faq/2742/",
+          "title": "Tapo Cameras: Setup, Features and Settings",
+          "publisher": "TP-Link",
+          "mustContain": [
+            "without an Internet connection",
+            "Local storage via SD card will continue to work",
+            "Tapo C200",
+            "Tapo C210"
+          ]
+        }
+      ],
+      "lastVerified": "2026-12-27"
+    }
+  }
+}

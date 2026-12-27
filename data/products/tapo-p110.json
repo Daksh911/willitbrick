@@ -1,0 +1,131 @@
+{
+  "$schema": "../product.schema.json",
+  "id": "tapo-p110",
+  "name": "TP-Link Tapo P110",
+  "brand": "TP-Link Tapo",
+  "category": "plug",
+  "match": {
+    "brands": [
+      "tapo",
+      "tp link"
+    ],
+    "exact": [
+      [
+        "p110"
+      ]
+    ],
+    "possible": [],
+    "exclude": [
+      "p110m"
+    ],
+    "doubt": [
+      "matter",
+      "p110 m"
+    ]
+  },
+  "answers": {
+    "worksOffline": {
+      "value": "yes",
+      "summary": "On/off control works in the app on your home Wi-Fi, and schedules keep running. Remote control needs internet, and Smart Actions need a hub.",
+      "basis": "stated",
+      "sources": [
+        {
+          "url": "https://www.tp-link.com/au/support/faq/3417/",
+          "title": "Tapo Smart Plug FAQ",
+          "publisher": "TP-Link",
+          "mustContain": [
+            "can be controlled via the Tapo app on your local network",
+            "Tapo P110"
+          ]
+        },
+        {
+          "url": "https://www.tp-link.com/us/support/faq/2463/",
+          "title": "Common questions about Schedule, Timer and Away mode",
+          "publisher": "TP-Link",
+          "mustContain": [
+            "Will schedule, timer, and away mode still work when the Smart device does not have internet access"
+          ]
+        }
+      ],
+      "lastVerified": "2026-12-27"
+    },
+    "accountRequired": {
+      "value": "yes",
+      "summary": "Setup needs the Tapo app and a TP-Link ID.",
+      "basis": "stated",
+      "sources": [
+        {
+          "url": "https://www.tp-link.com/us/support/faq/2846",
+          "title": "How to set up the Tapo Smart Plug",
+          "publisher": "TP-Link",
+          "mustContain": [
+            "use your TP-Link ID to log in"
+          ]
+        }
+      ],
+      "lastVerified": "2026-12-27"
+    },
+    "subscription": {
+      "value": "no",
+      "summary": "The official page describes control through a free app and mentions no paid plan.",
+      "basis": "stated",
+      "sources": [
+        {
+          "url": "https://www.tp-link.com/in/home-networking/smart-plug/tapo-p110/",
+          "title": "Tapo P110 product page",
+          "publisher": "TP-Link",
+          "mustContain": [
+            "manage easily through the free app"
+          ],
+          "scope": "India"
+        }
+      ],
+      "lastVerified": "2026-12-27"
+    },
+    "supportEnd": {
+      "value": "date",
+      "date": "2029-02-20",
+      "atLeast": false,
+      "summary": "Depends on the hardware version. The UK list says 20 Feb 2029 (V1) or at least 31 Dec 2029 (V1.20). The earliest date is used here.",
+      "basis": "stated",
+      "sources": [
+        {
+          "url": "https://static.tp-link.com/upload/manual/2026/202609/20260907/Statements%20of%20PSTI%20Compliance_TP-Link.pdf",
+          "title": "UK product security compliance statement",
+          "publisher": "TP-Link",
+          "mustContain": [
+            "Tapo P110 V1 20/2/2029",
+            "Tapo P110 V1.20 31/12/2029"
+          ],
+          "scope": "UK"
+        }
+      ],
+      "lastVerified": "2026-12-27"
+    },
+    "afterShutdown": {
+      "value": "some",
+      "summary": "A plug that is already set up should keep local app control and schedules. New setups and logins may fail, because they use a TP-Link ID.",
+      "basis": "inferred",
+      "sources": [
+        {
+          "url": "https://www.tp-link.com/au/support/faq/3417/",
+          "title": "Tapo Smart Plug FAQ",
+          "publisher": "TP-Link",
+          "mustContain": [
+            "can be controlled via the Tapo app on your local network",
+            "Tapo P110"
+          ]
+        },
+        {
+          "url": "https://www.tp-link.com/us/support/faq/2846",
+          "title": "How to set up the Tapo Smart Plug",
+          "publisher": "TP-Link",
+          "mustContain": [
+            "use your TP-Link ID to log in"
+          ]
+        }
+      ],
+      "lastVerified": "2026-12-27"
+    }
+  }
+}
